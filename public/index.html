@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claude 网页生成器</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">
+                <span class="title-icon">🤖</span>
+                Claude 网页生成器
+            </h1>
+            <p class="subtitle">输入关键词，让AI为您生成精美的网页</p>
+        </header>
+
+        <main class="main">
+            <div class="input-section">
+                <div class="input-group">
+                    <label for="keyword" class="input-label">输入关键词</label>
+                    <div class="input-wrapper">
+                        <input 
+                            type="text" 
+                            id="keyword" 
+                            class="keyword-input" 
+                            placeholder="例如：咖啡店、旅游博客、科技新闻..."
+                            maxlength="100000"
+                        >
+                        <button id="generateBtn" class="generate-btn">
+                            <span class="btn-text">生成网页</span>
+                            <span class="btn-icon">✨</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="loading-section" id="loadingSection" style="display: none;">
+                <div class="loading-spinner"></div>
+                <p class="loading-text">AI正在为您生成网页，请稍候...</p>
+            </div>
+
+            <div class="result-section" id="resultSection" style="display: none;">
+                <div class="result-header">
+                    <h2 class="result-title">生成的网页</h2>
+                    <div class="result-actions">
+                        <button id="viewBtn" class="action-btn view-btn">
+                            <span class="btn-icon">🌐</span>
+                            查看网页
+                        </button>
+                        <button id="downloadBtn" class="action-btn download-btn">
+                            <span class="btn-icon">📥</span>
+                            下载
+                        </button>
+                        <button id="newBtn" class="action-btn new-btn">
+                            <span class="btn-icon">🔄</span>
+                            重新生成
+                        </button>
+                    </div>
+                </div>
+                <div class="code-container">
+                    <div class="code-header">
+                        <span class="code-title">HTML代码</span>
+                        <button id="copyBtn" class="copy-btn">
+                            <span class="copy-icon">📋</span>
+                            复制
+                        </button>
+                    </div>
+                    <pre id="codeOutput" class="code-output"></pre>
+                </div>
+            </div>
+
+
+        </main>
+
+        <footer class="footer">
+            <p>Powered by Claude 4 • 让AI为您创造无限可能</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "claude-web-generator",
+  "version": "1.0.0",
+  "description": "一个基于Claude 4 Sonnet的网页生成器",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.0",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["claude", "ai", "web-generator"],
+  "author": "",
+  "license": "MIT"
+}
